@@ -1,0 +1,7 @@
+# By: Raiyaan T.
+
+pyroomacoustics>=0.7.0
+numpy~=2.3.2
+matplotlib~=3.10.3
+soundfile  # For .wav I/O
+scipy~=1.16.0
